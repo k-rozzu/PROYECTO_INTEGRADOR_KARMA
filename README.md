@@ -18,7 +18,7 @@
   <img alt="Español e inglés" src="https://img.shields.io/badge/ES%20%2F%20EN-17181B?style=for-the-badge">
 </p>
 
-<sub>PROYECTO INTEGRADOR EN DESARROLLO · ENTORNO LOCAL XAMPP · SUCURSALES MANZANILLO Y COLIMA</sub>
+<sub>PROYECTO INTEGRADOR · ENTORNO LOCAL XAMPP · SUCURSALES MANZANILLO Y COLIMA</sub>
 
 <br>
 
